@@ -13,9 +13,9 @@ services:
       - traefik.docker.network=gateway
       - traefik.http.services.bark.loadbalancer.server.port=8080
       - traefik.http.services.bark.loadbalancer.server.scheme=http
-      - traefik.http.routers.bark-https.entrypoints=websecure
-      - traefik.http.routers.bark-https.rule=${HOST_RULE}
-      - traefik.http.routers.bark-https.tls=true
+      - traefik.http.routers.bark.entrypoints=websecure
+      - traefik.http.routers.bark.rule=${HOST_RULE}
+      - traefik.http.routers.bark.tls=true
 
 volumes:
   data:

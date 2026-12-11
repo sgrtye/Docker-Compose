@@ -13,9 +13,9 @@ services:
       - traefik.docker.network=gateway
       - traefik.http.services.uptimekuma.loadbalancer.server.port=3001
       - traefik.http.services.uptimekuma.loadbalancer.server.scheme=http
-      - traefik.http.routers.uptimekuma-https.entrypoints=websecure
-      - traefik.http.routers.uptimekuma-https.rule=${HOST_RULE}
-      - traefik.http.routers.uptimekuma-https.tls=true
+      - traefik.http.routers.uptimekuma.entrypoints=websecure
+      - traefik.http.routers.uptimekuma.rule=${HOST_RULE}
+      - traefik.http.routers.uptimekuma.tls=true
 
 volumes:
   data:

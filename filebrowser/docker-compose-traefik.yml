@@ -14,9 +14,9 @@ services:
       - traefik.docker.network=gateway
       - traefik.http.services.filebrowser.loadbalancer.server.port=80
       - traefik.http.services.filebrowser.loadbalancer.server.scheme=http
-      - traefik.http.routers.filebrowser-https.entrypoints=websecure
-      - traefik.http.routers.filebrowser-https.rule=${HOST_RULE}
-      - traefik.http.routers.filebrowser-https.tls=true
+      - traefik.http.routers.filebrowser.entrypoints=websecure
+      - traefik.http.routers.filebrowser.rule=${HOST_RULE}
+      - traefik.http.routers.filebrowser.tls=true
 
 volumes:
   folder:
