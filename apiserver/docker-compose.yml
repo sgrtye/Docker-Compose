@@ -11,8 +11,6 @@ services:
       - cache:/cache:rw
     environment:
       - TZ=${TZ}
-      - SUI_URL=${SUI_URL}
-      - SUI_TOKEN=${SUI_TOKEN}
 volumes:
   cache:
 
