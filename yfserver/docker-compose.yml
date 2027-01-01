@@ -1,12 +1,12 @@
 services:
-  apiserver:
-    container_name: apiserver
-    image: ${APP_IMAGE:-sgrtye/apiserver:latest}
+  yfserver:
+    container_name: yfserver
+    image: ${APP_IMAGE:-sgrtye/yfserver:latest}
     restart: unless-stopped
     ports:
       - 8888:80
     networks:
-      - apiserver
+      - yfserver
     volumes:
       - cache:/cache:rw
     environment:
@@ -15,5 +15,5 @@ volumes:
   cache:
 
 networks:
-  apiserver:
+  yfserver:
     driver: bridge
