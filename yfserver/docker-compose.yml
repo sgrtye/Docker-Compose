@@ -9,8 +9,7 @@ services:
       - yfserver
     volumes:
       - cache:/cache:rw
-    environment:
-      - TZ=${TZ}
+
 volumes:
   cache:
 
